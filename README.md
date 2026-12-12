@@ -7,6 +7,10 @@ https://github.com/timothygrant80/cisTEM . Original citation: https://journals.i
 
 pytorch, numpy, mrcfile
 
+## Update 20261211
+
+Speed up by ~ 10x. Now on an RTX 5070 Ti, it takes 0.6 seconds to generate a particle image with the same parameter.
+
 ## Update 20260825
 
 This is a major update. Here is the changelog.
